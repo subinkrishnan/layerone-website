@@ -20,6 +20,16 @@ h1,h2,h3{font-family:Manrope,Arial,sans-serif;letter-spacing:-.02em;line-height:
 header.top{background:var(--night);color:#fff;padding:0 max(5vw,18px)}
 header.top .in{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 20px Manrope,sans-serif;letter-spacing:-.02em}
+header.top{position:sticky;top:0;z-index:10}
+.nl{display:flex;gap:2px;align-items:center;flex-wrap:wrap}
+.nl a{color:#CBD5E1;text-decoration:none;font-size:15px;padding:10px 13px;border-radius:999px}
+.nl a:hover,.nl a[aria-current=page]{color:#fff;background:rgba(255,255,255,.08)}
+.nl .cta{background:#fff;color:#081B4D;font-weight:600;margin-left:6px}
+.nl .cta:hover{background:#fff;color:#081B4D}
+@media(max-width:860px){.nl .hide{display:none}}
+.home{display:inline-flex;align-items:center;min-height:44px;color:#CBD5E1;text-decoration:none;font-size:15px;margin-bottom:18px}
+.home:hover{color:#fff}
+.home:focus-visible,.nl a:focus-visible{outline:3px solid #2DD4BF;outline-offset:3px}
 .back{color:#CBD5E1;text-decoration:none;font-size:15px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
 .back:hover{color:#fff}
 .hero{background:var(--night);color:#fff;padding:56px max(5vw,18px) 64px}
@@ -48,8 +58,8 @@ footer nav a:hover{color:#fff}
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><a class="logo" href="index.html"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><g stroke="#2DD4BF" stroke-width="1.4" opacity=".85"><path d="M5 8 15 4 25 9 22 21 11 25 5 8M15 4 15 15 22 21M15 15 5 8M15 15 11 25"/></g><g fill="#fff"><circle cx="5" cy="8" r="2.4"/><circle cx="15" cy="4" r="2.4"/><circle cx="25" cy="9" r="2.4"/><circle cx="22" cy="21" r="2.4"/><circle cx="11" cy="25" r="2.4"/></g><circle cx="15" cy="15" r="3.4" fill="#2DD4BF"/></svg>LayerOne</a><a class="back" href="index.html#contact">Request a briefing</a></div></header>
-<section class="hero"><div class="in"><p class="k">Security and sovereignty</p><h1>Your data stays under your control.</h1><p class="s">How Steer is designed to keep operator data, models and decisions inside the boundary you set.</p></div></section>
+<header class="top"><div class="in"><a class="logo" href="index.html" aria-label="LayerOne home"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><g stroke="#2DD4BF" stroke-width="1.4" opacity=".85"><path d="M5 8 15 4 25 9 22 21 11 25 5 8M15 4 15 15 22 21M15 15 5 8M15 15 11 25"/></g><g fill="#fff"><circle cx="5" cy="8" r="2.4"/><circle cx="15" cy="4" r="2.4"/><circle cx="25" cy="9" r="2.4"/><circle cx="22" cy="21" r="2.4"/><circle cx="11" cy="25" r="2.4"/></g><circle cx="15" cy="15" r="3.4" fill="#2DD4BF"/></svg>LayerOne</a><nav class="nl" aria-label="Main"><a class="hide" href="index.html#suite">Steer</a><a class="hide" href="index.html#trust">Trust Layer</a><a class="hide" href="index.html#decisions">Decisions</a><a class="hide" href="index.html#sovereign">Sovereign</a><a class="hide" href="security.html" aria-current="page">Security</a><a class="cta" href="index.html#contact">Request a briefing</a></nav></div></header>
+<section class="hero"><div class="in"><a class="home" href="index.html">← Back to home</a><p class="k">Security and sovereignty</p><h1>Your data stays under your control.</h1><p class="s">How Steer is designed to keep operator data, models and decisions inside the boundary you set.</p></div></section>
 <main>
 <h2>Where Steer runs</h2>
 <div class="grid">
