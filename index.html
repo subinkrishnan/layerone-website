@@ -308,6 +308,44 @@ nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;m
 .cta2 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .cta2 .mail{margin-top:16px;color:#CBD5E1;font-size:15px}
 .stars{position:absolute;inset:0;width:100%;height:100%;opacity:.6;pointer-events:none}
+
+/* about, faq, form */
+.ag{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+@media(max-width:900px){.ag{grid-template-columns:minmax(0,1fr)}}
+.beliefs{list-style:none;margin:0;padding:0}
+.beliefs li{padding:18px 0;border-top:1px solid var(--line)}
+.beliefs b{display:block;font:700 18px Manrope,sans-serif;margin-bottom:4px}
+.beliefs span{color:var(--sl)}
+.faq{background:var(--soft)}
+.qa{margin-top:36px;border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:14px 0;font:700 17px Manrope,sans-serif}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--teal);font:600 20px Inter,sans-serif;transition:transform .25s}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.qa p{color:var(--sl);max-width:70ch;padding:0 0 18px}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:900px){.cg{grid-template-columns:minmax(0,1fr)}}
+.cinfo{list-style:none;padding:0;margin:28px 0 0}
+.cinfo li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15px}
+.cinfo b{color:#CBD5E1;font-weight:600}
+.dform{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;backdrop-filter:blur(6px)}
+.dform h3{font-size:22px;font-weight:800;margin-bottom:4px}
+.dform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#E2E8F0}
+.dform input:not([type=checkbox]),.dform select,.dform textarea{font:16px Inter,sans-serif;min-height:46px;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(5,14,36,.55);color:#fff;width:100%}
+.dform textarea{resize:vertical;min-height:88px}
+.dform input:focus-visible,.dform select:focus-visible,.dform textarea:focus-visible{outline:3px solid var(--bright);outline-offset:1px}
+.dform [aria-invalid=true]{border-color:#F87171}
+.r2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.r2{grid-template-columns:minmax(0,1fr)}}
+.dform .ck{grid-template-columns:22px minmax(0,1fr);align-items:start;font-weight:500;color:#CBD5E1}
+.dform .ck input{width:20px;height:20px;margin:2px 0 0;accent-color:#2DD4BF}
+.dform .ck a{color:#fff}
+.dform .btn{justify-self:start;border:0;cursor:pointer;font:600 16px Inter,sans-serif}
+.dform .btn[disabled]{opacity:.6;cursor:wait}
+.fmsg{font-size:15px;min-height:1.4em;color:#CBD5E1}
+.fmsg.ok{color:#5EEAD4}.fmsg.err{color:#FCA5A5}
 footer{background:var(--night);color:#CBD5E1;padding:40px max(5vw,18px)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer nav{position:static;background:none;border:0}
@@ -330,6 +368,7 @@ footer small{font-size:14px}
       <a href="#trust">Trust Layer</a>
       <a href="#decisions">Decisions</a>
       <a href="#sovereign">Sovereign</a>
+      <a href="security.html">Security</a>
       <a class="cta" href="#contact">Request a briefing</a>
     </div>
   </div>
@@ -554,13 +593,60 @@ footer small{font-size:14px}
   </div>
 </section>
 
+<section class="band about" id="about">
+  <div class="wrap ag">
+    <div>
+      <p class="kick">About LayerOne</p>
+      <h2>Built by operators. For operators.</h2>
+      <p class="sub">LayerOne is a Singapore company building Steer, the Enterprise Decision OS. Our team comes from inside telecom operators, so we build for the decisions operators make every day.</p>
+    </div>
+    <ul class="beliefs">
+      <li><b>Problem first, not AI first</b><span>Operations were never designed to check decisions before they go live. AI speeds that problem up. It did not create it.</span></li>
+      <li><b>The operator stays in control</b><span>Steer applies your business rules and policies. People set the limits and approve what matters.</span></li>
+      <li><b>Work alongside, never replace</b><span>Your BSS, CRM and campaign tools stay the System of Record. Steer Decide is the System of Decision.</span></li>
+      <li><b>Start small, measure, then scale</b><span>One decision, measured against a control group, before anything goes wider.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <p class="kick">FAQ</p>
+    <h2>Hard questions, short answers.</h2>
+    <div class="qa" id="qa"></div>
+    <p class="ill" style="font-size:15px;margin-top:22px">More on data protection and deployment on our <a href="security.html">Security and sovereignty</a> page.</p>
+  </div>
+</section>
+
 <section class="band cta2" id="contact">
   <canvas class="stars" id="stars" aria-hidden="true"></canvas>
-  <div class="wrap" style="position:relative">
-    <h2>See Steer decide on your own data.</h2>
-    <p class="sub">A short briefing for your commercial, technology and data leaders, built around one decision that matters to you.</p>
-    <div class="acts"><a class="btn w" href="mailto:l1@l1.sg?subject=Steer%20briefing%20request">Request a briefing</a></div>
-    <p class="mail">Or write to l1@l1.sg</p>
+  <div class="wrap cg" style="position:relative">
+    <div>
+      <h2>See Steer decide on your own data.</h2>
+      <p class="sub">A short briefing for your commercial, technology and data leaders, built around one decision that matters to you.</p>
+      <ul class="cinfo">
+        <li><b>Email</b><span>l1@l1.sg</span></li>
+        <li><b>Office</b><span>Singapore</span></li>
+        <li><b>Reply</b><span>By email, from the LayerOne team.</span></li>
+      </ul>
+    </div>
+    <form class="dform" id="dform" novalidate>
+      <h3>Request a briefing</h3>
+      <div class="r2">
+        <label>Name *<input id="f-name" name="name" autocomplete="name" required aria-describedby="fmsg"></label>
+        <label>Work email *<input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="fmsg"></label>
+      </div>
+      <div class="r2">
+        <label>Company *<input id="f-company" name="company" autocomplete="organization" required aria-describedby="fmsg"></label>
+        <label>Role<input id="f-role" name="role" autocomplete="organization-title"></label>
+      </div>
+      <label>Area of interest<select id="f-topic" name="topic"><option>Churn and retention</option><option>Revenue and leakage</option><option>Network experience</option><option>Fraud and risk</option><option>Reporting with Steer Build</option><option>Something else</option></select></label>
+      <label>Message<textarea id="f-msg" name="message" rows="3" maxlength="1000" placeholder="The decision you want to improve"></textarea></label>
+      <input type="text" name="_gotcha" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <label class="ck"><input id="f-ok" type="checkbox" required aria-describedby="fmsg"><span>I agree that LayerOne may use these details to reply, as set out in the <a href="privacy.html">Privacy notice</a>.</span></label>
+      <button class="btn w" type="submit" id="f-send">Send request</button>
+      <p class="fmsg" id="fmsg" aria-live="assertive"></p>
+    </form>
   </div>
 </section>
 </main>
@@ -568,7 +654,7 @@ footer small{font-size:14px}
 <footer>
   <div class="wrap">
     <a class="logo" href="#top" style="font-size:18px"><svg width="24" height="24" viewBox="0 0 30 30" aria-hidden="true"><g stroke="#2DD4BF" stroke-width="1.4" opacity=".85"><path d="M5 8 15 4 25 9 22 21 11 25 5 8M15 4 15 15 22 21M15 15 5 8M15 15 11 25"/></g><g fill="#fff"><circle cx="5" cy="8" r="2.4"/><circle cx="15" cy="4" r="2.4"/><circle cx="25" cy="9" r="2.4"/><circle cx="22" cy="21" r="2.4"/><circle cx="11" cy="25" r="2.4"/></g><circle cx="15" cy="15" r="3.4" fill="#2DD4BF"/></svg>LayerOne</a>
-    <div class="fl"><a href="#suite">Steer</a><a href="#trust">Trust Layer</a><a href="#decisions">Decisions</a><a href="#sovereign">Sovereign</a><a href="#contact">Contact</a></div>
+    <div class="fl"><a href="#suite">Steer</a><a href="#trust">Trust Layer</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#contact">Contact</a></div>
     <small>© 2026 LayerOne · Singapore · Built by operators. For operators.</small>
   </div>
 </footer>
@@ -716,6 +802,44 @@ const roD=new ResizeObserver(placeM);roD.observe(dock);
 const inds=[['Telecom','Available'],['Banking','Planned'],['Utilities','Planned'],['Manufacturing','Planned']];
 const one=inds.map(x=>`<span>${esc(x[0])}<small class="${x[1]==='Planned'?'pl':''}">${esc(x[1])}</small></span>`).join('');
 $('#mqt').innerHTML=one;
+
+
+/* FAQ */
+const faqs=[
+['We already have data and engineers. Why do we need this?','Data shows what happened. Steer decides what to do next, checks it against your rules before it goes live, and measures the result, across the systems you already run.'],
+['Why not build it ourselves?','You can build models. Steer is the layer around them: root cause, options, policy checks, approvals, audit and measurement, plus a telecom data model and decision skills, maintained for you. Compare both routes with your own numbers.'],
+['Do we replace or migrate anything?','No. Your BSS, CRM and campaign tools stay the System of Record. Steer works alongside them and can read supported data platforms in place.'],
+['Where does our data go?','Steer is designed to run in a supported cloud you select, on-premises or fully air-gapped, with one isolated install per operator.'],
+['What if the AI is wrong?','Every live action passes the Trust Layer: policy, eligibility and margin checks, a decision brief with reasons, and people approving within limits you set.'],
+['Who is accountable for a decision?','Your team. Each decision records its owner, its approval and its action, on an audit trail.'],
+['We already have a churn model. Is it wasted?','No. Steer is designed to work with your existing models and use their scores in its decisions.'],
+['How do we start?','With Signal mode: we find and size the opportunity from a data extract, with no integration. A controlled pilot then measures real impact before you scale.'],
+['What is available today, and what is planned?','We label it. Dashboards by prompt and widget in Steer Build are available now. Use cases, agents and workflows in Steer Build are planned. Screens on this site use illustrative or synthetic data.']];
+document.getElementById('qa').innerHTML=faqs.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+/* demo request form */
+const FORM_ENDPOINT='';/* paste your Formspree URL here, e.g. https://formspree.io/f/xxxxxxx */
+const df=document.getElementById('dform'),fm=document.getElementById('fmsg'),fb=document.getElementById('f-send');
+const val=id=>document.getElementById(id).value.trim();
+df.addEventListener('submit',async e=>{
+  e.preventDefault();fm.className='fmsg';
+  const need=['f-name','f-email','f-company'];let bad=null;
+  need.forEach(id=>{const el=document.getElementById(id),ok=id==='f-email'?/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()):!!el.value.trim();el.setAttribute('aria-invalid',!ok);if(!ok&&!bad)bad=el});
+  if(bad){fm.textContent='Please fill in your name, a valid work email and your company.';fm.classList.add('err');bad.focus();return}
+  const okb=document.getElementById('f-ok');okb.setAttribute('aria-invalid',!okb.checked);if(!okb.checked){fm.textContent='Please tick the box to agree to the privacy notice.';fm.classList.add('err');okb.focus();return}
+  if(document.getElementById('f-hp').value)return;
+  const data={name:val('f-name'),email:val('f-email'),company:val('f-company'),role:val('f-role'),topic:val('f-topic'),message:val('f-msg')};
+  if(!FORM_ENDPOINT){
+    const body=`Name: ${data.name}\nEmail: ${data.email}\nCompany: ${data.company}\nRole: ${data.role}\nInterest: ${data.topic}\n\n${data.message}`;
+    location.href='mailto:l1@l1.sg?subject='+encodeURIComponent('Steer briefing request: '+data.company)+'&body='+encodeURIComponent(body);
+    fm.textContent='Your email app should open with the request filled in. Press send there to complete it. If it does not open, write to l1@l1.sg.';return}
+  fb.disabled=true;fb.textContent='Sending…';
+  try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify(data)});
+    if(!r.ok)throw new Error(r.status);
+    df.reset();fm.textContent='Request sent. We will reply by email.';fm.classList.add('ok')}
+  catch(err){fm.textContent='Your request could not be sent. Please try again, or write to l1@l1.sg.';fm.classList.add('err')}
+  finally{fb.disabled=false;fb.textContent='Send request'}
+});
 
 /* contact stars */
 const sc=$('#stars');
